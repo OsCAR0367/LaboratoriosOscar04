@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/LaboratoriosOscar04/Views/Cliente/Details.cshtml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/LaboratoriosOscar04/Views/Cliente/Details.cshtml" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="@model LaboratoriosOscar04.Models.Cliente&#10;&#10;@{&#10;    ViewData[&quot;Title&quot;] = &quot;Detalles del Cliente&quot;;&#10;}&#10;&#10;&lt;h1&gt;@ViewData[&quot;Title&quot;]&lt;/h1&gt;&#10;&#10;&lt;div class=&quot;card&quot;&gt;&#10;    &lt;div class=&quot;card-header&quot;&gt;&#10;        &lt;h4&gt;Información del Cliente&lt;/h4&gt;&#10;    &lt;/div&gt;&#10;    &lt;div class=&quot;card-body&quot;&gt;&#10;        &lt;dl class=&quot;row&quot;&gt;&#10;            &lt;dt class=&quot;col-sm-3&quot;&gt;@Html.DisplayNameFor(model =&gt; model.Clienteid)&lt;/dt&gt;&#10;            &lt;dd class=&quot;col-sm-9&quot;&gt;@Html.DisplayFor(model =&gt; model.Clienteid)&lt;/dd&gt;&#10;            &#10;            &lt;dt class=&quot;col-sm-3&quot;&gt;@Html.DisplayNameFor(model =&gt; model.Nombre)&lt;/dt&gt;&#10;            &lt;dd class=&quot;col-sm-9&quot;&gt;@Html.DisplayFor(model =&gt; model.Nombre)&lt;/dd&gt;&#10;            &#10;            &lt;dt class=&quot;col-sm-3&quot;&gt;@Html.DisplayNameFor(model =&gt; model.Correo)&lt;/dt&gt;&#10;            &lt;dd class=&quot;col-sm-9&quot;&gt;@Html.DisplayFor(model =&gt; model.Correo)&lt;/dd&gt;&#10;            &#10;            &lt;dt class=&quot;col-sm-3&quot;&gt;@Html.DisplayNameFor(model =&gt; model.Fechacreacion)&lt;/dt&gt;&#10;            &lt;dd class=&quot;col-sm-9&quot;&gt;@Html.DisplayFor(model =&gt; model.Fechacreacion)&lt;/dd&gt;&#10;        &lt;/dl&gt;&#10;    &lt;/div&gt;&#10;&lt;/div&gt;&#10;&#10;&lt;div class=&quot;mt-3&quot;&gt;&#10;    &lt;a asp-action=&quot;Edit&quot; asp-route-id=&quot;@Model.Clienteid&quot; class=&quot;btn btn-warning&quot;&gt;Editar&lt;/a&gt;&#10;    &lt;a asp-action=&quot;Index&quot; class=&quot;btn btn-secondary&quot;&gt;Volver a la Lista&lt;/a&gt;&#10;&lt;/div&gt;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/LaboratoriosOscar04/Views/Cliente/Edit.cshtml">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/LaboratoriosOscar04/Views/Cliente/Edit.cshtml" />
+              <option name="originalContent" value="&#10;" />
+              <option name="updatedContent" value="@model LaboratoriosOscar04.Models.Cliente&#10;&#10;@{&#10;    ViewData[&quot;Title&quot;] = &quot;Editar Cliente&quot;;&#10;}&#10;&#10;&lt;h1&gt;@ViewData[&quot;Title&quot;]&lt;/h1&gt;&#10;&#10;&lt;div class=&quot;row&quot;&gt;&#10;    &lt;div class=&quot;col-md-6&quot;&gt;&#10;        &lt;form asp-action=&quot;Edit&quot;&gt;&#10;            &lt;div asp-validation-summary=&quot;ModelOnly&quot; class=&quot;text-danger&quot;&gt;&lt;/div&gt;&#10;            &#10;            &lt;input type=&quot;hidden&quot; asp-for=&quot;Clienteid&quot; /&gt;&#10;            &#10;            &lt;div class=&quot;form-group mb-3&quot;&gt;&#10;                &lt;label asp-for=&quot;Nombre&quot; class=&quot;control-label&quot;&gt;&lt;/label&gt;&#10;                &lt;input asp-for=&quot;Nombre&quot; class=&quot;form-control&quot; /&gt;&#10;                &lt;span asp-validation-for=&quot;Nombre&quot; class=&quot;text-danger&quot;&gt;&lt;/span&gt;&#10;            &lt;/div&gt;&#10;            &#10;            &lt;div class=&quot;form-group mb-3&quot;&gt;&#10;                &lt;label asp-for=&quot;Correo&quot; class=&quot;control-label&quot;&gt;&lt;/label&gt;&#10;                &lt;input asp-for=&quot;Correo&quot; class=&quot;form-control&quot; type=&quot;email&quot; /&gt;&#10;                &lt;span asp-validation-for=&quot;Correo&quot; class=&quot;text-danger&quot;&gt;&lt;/span&gt;&#10;            &lt;/div&gt;&#10;            &#10;            &lt;div class=&quot;form-group mb-3&quot;&gt;&#10;                &lt;label asp-for=&quot;Fechacreacion&quot; class=&quot;control-label&quot;&gt;&lt;/label&gt;&#10;                &lt;input asp-for=&quot;Fechacreacion&quot; class=&quot;form-control&quot; type=&quot;datetime-local&quot; /&gt;&#10;                &lt;span asp-validation-for=&quot;Fechacreacion&quot; class=&quot;text-danger&quot;&gt;&lt;/span&gt;&#10;            &lt;/div&gt;&#10;            &#10;            &lt;div class=&quot;form-group&quot;&gt;&#10;                &lt;input type=&quot;submit&quot; value=&quot;Guardar Cambios&quot; class=&quot;btn btn-primary&quot; /&gt;&#10;                &lt;a asp-action=&quot;Index&quot; class=&quot;btn btn-secondary&quot;&gt;Volver a la Lista&lt;/a&gt;&#10;            &lt;/div&gt;&#10;        &lt;/form&gt;&#10;    &lt;/div&gt;&#10;&lt;/div&gt;&#10;&#10;@section Scripts {&#10;    @{await Html.RenderPartialAsync(&quot;_ValidationScriptsPartial&quot;);}&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
